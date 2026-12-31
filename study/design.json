@@ -1,0 +1,205 @@
+{
+ "cut": "2024-01-03 13:24:25",
+ "slower": {
+  "alerts": 2453,
+  "pushes": 497,
+  "noise alerts": 400,
+  "noise share, pushes equal": 32.6,
+  "score": {
+   "slowproof": [
+    69.9,
+    65.6,
+    74.3
+   ],
+   "Mozilla's own t value": [
+    57.1,
+    52.1,
+    61.8
+   ],
+   "size of the change in percent": [
+    56.4,
+    50.9,
+    61.6
+   ],
+   "t value, 24 runs before and 12 after": [
+    58.7,
+    53.4,
+    63.7
+   ],
+   "number of alerts in the push": [
+    61.5,
+    56.7,
+    66.2
+   ],
+   "earlier verdicts for the family": [
+    65.6,
+    60.8,
+    70.2
+   ],
+   "tests of the family that moved": [
+    62.9,
+    58.9,
+    67.2
+   ]
+  },
+  "lead": {
+   "Mozilla's own t value": [
+    12.8,
+    6.8,
+    18.9
+   ],
+   "size of the change in percent": [
+    13.5,
+    6.5,
+    20.3
+   ],
+   "t value, 24 runs before and 12 after": [
+    11.2,
+    5.6,
+    17.2
+   ],
+   "number of alerts in the push": [
+    8.4,
+    3.5,
+    13.0
+   ],
+   "earlier verdicts for the family": [
+    4.3,
+    0.8,
+    7.8
+   ],
+   "tests of the family that moved": [
+    6.9,
+    2.7,
+    11.3
+   ]
+  },
+  "score, every alert equal": {
+   "slowproof": 78.1,
+   "Mozilla's own t value": 66.2,
+   "size of the change in percent": 57.2,
+   "t value, 24 runs before and 12 after": 71.5,
+   "number of alerts in the push": 76.7,
+   "earlier verdicts for the family": 64.2,
+   "tests of the family that moved": 69.7
+  },
+  "verdicts": {
+   "likely real": {
+    "alerts": 1859,
+    "share of alerts, pushes equal": 38.3,
+    "really real": 82.3
+   },
+   "unclear": {
+    "alerts": 529,
+    "share of alerts, pushes equal": 50.9,
+    "really real": 62.1
+   },
+   "likely noise": {
+    "alerts": 65,
+    "share of alerts, pushes equal": 10.7,
+    "really real": 39.1
+   }
+  }
+ },
+ "faster": {
+  "alerts": 3261,
+  "pushes": 555,
+  "noise alerts": 336,
+  "noise share, pushes equal": 27.8,
+  "score": {
+   "slowproof": [
+    70.6,
+    66.0,
+    74.9
+   ],
+   "Mozilla's own t value": [
+    63.0,
+    58.5,
+    67.4
+   ],
+   "size of the change in percent": [
+    50.1,
+    44.4,
+    55.3
+   ],
+   "t value, 24 runs before and 12 after": [
+    59.7,
+    55.3,
+    64.3
+   ],
+   "number of alerts in the push": [
+    66.9,
+    62.2,
+    71.3
+   ],
+   "earlier verdicts for the family": [
+    61.4,
+    56.5,
+    66.1
+   ],
+   "tests of the family that moved": [
+    66.6,
+    62.7,
+    70.5
+   ]
+  },
+  "lead": {
+   "Mozilla's own t value": [
+    7.6,
+    2.0,
+    12.9
+   ],
+   "size of the change in percent": [
+    20.5,
+    13.3,
+    28.0
+   ],
+   "t value, 24 runs before and 12 after": [
+    10.9,
+    6.1,
+    15.6
+   ],
+   "number of alerts in the push": [
+    3.8,
+    -0.3,
+    7.8
+   ],
+   "earlier verdicts for the family": [
+    9.3,
+    5.3,
+    13.2
+   ],
+   "tests of the family that moved": [
+    4.0,
+    0.0,
+    7.8
+   ]
+  },
+  "score, every alert equal": {
+   "slowproof": 80.6,
+   "Mozilla's own t value": 74.7,
+   "size of the change in percent": 60.7,
+   "t value, 24 runs before and 12 after": 70.1,
+   "number of alerts in the push": 77.1,
+   "earlier verdicts for the family": 61.2,
+   "tests of the family that moved": 79.5
+  },
+  "verdicts": {
+   "likely real": {
+    "alerts": 2577,
+    "share of alerts, pushes equal": 41.5,
+    "really real": 84.8
+   },
+   "unclear": {
+    "alerts": 625,
+    "share of alerts, pushes equal": 49.5,
+    "really real": 66.2
+   },
+   "likely noise": {
+    "alerts": 59,
+    "share of alerts, pushes equal": 9.0,
+    "really real": 46.7
+   }
+  }
+ }
+}

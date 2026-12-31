@@ -1,0 +1,27 @@
+{
+ "noise by family, pushes equal": {
+  "sccache cache_write_errors": 21.9,
+  "installer size": 16.4,
+  "decision": 9.7
+ },
+ "slower, without sccache cache_write_errors": {
+  "alerts": 1648,
+  "noise": 155,
+  "slowproof": 76.5,
+  "Mozilla's own t value": 50.0,
+  "size of the change in percent": 49.4,
+  "t value, 24 runs before and 12 after": 47.1,
+  "number of alerts in the push": 62.5,
+  "earlier verdicts for the family": 75.4,
+  "tests of the family that moved": 63.6
+ },
+ "slower, first alerts of a family (no record)": {
+  "alerts": 22
+ },
+ "slower, slowproof given no record": 58.1,
+ "faster, slowproof given no record": 65.7,
+ "likely noise, without sccache cache_write_errors": {
+  "alerts": 24,
+  "really real, pushes equal": 15.9
+ }
+}
